@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^15.2.4",
-    "@angular/cli": "^15.2.4",
+    "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^15.2.5",
     "@angular/language-service": "^15.2.5",
     "@babel/cli": "^7.28.3",
